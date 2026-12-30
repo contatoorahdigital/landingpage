@@ -1,37 +1,31 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/1ua2kfq9s-me6.js"
-3:"/_next/static/chunks/0lg56l-eqihd9.js"
+3:"/_next/static/chunks/379erxz-j2z0-.js"
 4:I[43494,["$2","$3"],"Providers"]
 5:I[39756,["$2","$3"],"default"]
 6:I[37457,["$2","$3"],"default"]
-8:"/_next/static/chunks/0ztbhuz-h4xuj.js"
-9:"/_next/static/chunks/1tirtu0zlzkqf.js"
-a:I[93963,["$2","$3","$8","$9"],"Header"]
-b:I[61564,["$2","$3","$8","$9"],"Hero"]
-c:I[94665,["$2","$3","$8","$9"],"Marquee"]
-d:I[94665,["$2","$3","$8","$9"],"Intro"]
-e:I[94665,["$2","$3","$8","$9"],"Problem"]
-f:I[94665,["$2","$3","$8","$9"],"Method"]
-10:I[94665,["$2","$3","$8","$9"],"Reels"]
-11:I[52752,["$2","$3","$8","$9"],"Benefits"]
-12:I[52752,["$2","$3","$8","$9"],"HowItWorks"]
-13:I[52752,["$2","$3","$8","$9"],"FinalCta"]
-14:I[52752,["$2","$3","$8","$9"],"Faq"]
-15:I[52752,["$2","$3","$8","$9"],"Footer"]
-16:I[97367,["$2","$3"],"OutletBoundary"]
-17:"$Sreact.suspense"
-19:"ViewportBoundary"
-1a:I[97367,["$2","$3"],"$19"]
-1c:"MetadataBoundary"
-1d:I[97367,["$2","$3"],"$1c"]
-1f:I[68027,["$2","$3"],"default",1]
-:HL["/_next/static/chunks/351je6v906pzd.css","style"]
+8:"/_next/static/chunks/0lrbfp45sel3f.js"
+9:I[93963,["$2","$3","$8"],"Header"]
+a:I[61564,["$2","$3","$8"],"Hero"]
+b:I[94665,["$2","$3","$8"],"Reels"]
+c:I[52752,["$2","$3","$8"],"Packages"]
+d:I[94665,["$2","$3","$8"],"HowItWorks"]
+e:I[52752,["$2","$3","$8"],"Faq"]
+f:I[52752,["$2","$3","$8"],"Closing"]
+10:I[97367,["$2","$3"],"OutletBoundary"]
+11:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:"MetadataBoundary"
+17:I[97367,["$2","$3"],"$16"]
+19:I[68027,["$2","$3"],"default",1]
+:HL["/_next/static/chunks/17zgj2fhwdmm-.css","style"]
 :HL["/_next/static/media/72473373e412ffca-s.p.12ukhzf-lem3a.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-:HL["/_next/static/media/8056169c9d560660-s.p.41rroleoq1br7.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/_next/static/media/c6a5c2fdc12da45c-s.p.17-aodiw50953.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$La",null,{}],["$","main",null,{"children":[["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}],["$","$L12",null,{}],["$","$L13",null,{}],["$","$L14",null,{}]]}],["$","$L15",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/0ztbhuz-h4xuj.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/1tirtu0zlzkqf.js","async":true,"nonce":"$undefined"}]],["$","$L16",null,{"children":["$","$17",null,{"name":"Next.MetadataOutlet","children":"$@18"}]}]]}],"p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/351je6v906pzd.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1ua2kfq9s-me6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/0lg56l-eqihd9.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","className":"jclY1q_variable Y9j-vq_variable NClwYa_variable antialiased","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1a",null,{"children":"$L1b"}],["$","$L1d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$17",null,{"name":"Next.Metadata","children":"$L1e"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$1f",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/351je6v906pzd.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"jSbF77pl-5mpC_VvF2j6W"}
-1b:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
-20:I[27201,["$2","$3"],"IconMark"]
-18:null
-1e:[["$","title","0",{"children":"ORAH Digital · Reels com direção para negócio local"}],["$","meta","1",{"name":"description","content":"Direção, captação e edição de Reels para negócio local em Tubarão/SC. Você não precisa saber de câmera, enquadramento ou edição."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.2eg3mbkhakdws.svg","sizes":"any","type":"image/svg+xml"}],["$","$L20","3",{}]]
+:HL["/_next/static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+7:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[[["$","$L9",null,{}],["$","main",null,{"className":"relative z-10 rounded-b-[32px] bg-bg md:rounded-b-[48px]","children":[["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}]]}],["$","$Lf",null,{}]],[["$","script","script-0",{"src":"/_next/static/chunks/0lrbfp45sel3f.js","async":true,"nonce":"$undefined"}]],["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/17zgj2fhwdmm-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/1ua2kfq9s-me6.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/379erxz-j2z0-.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"pt-BR","className":"_ToE7q_variable Y9j-vq_variable NClwYa_variable antialiased","children":["$","body",null,{"children":["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":"$L15"}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":"$L18"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$19",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/17zgj2fhwdmm-.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"JixNamN9MFi9v5CxwNNn_"}
+15:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+1a:I[27201,["$2","$3"],"IconMark"]
+12:null
+18:[["$","title","0",{"children":"Produção de Reels em Tubarão/SC | ORAH Digital"}],["$","meta","1",{"name":"description","content":"A ORAH Digital cria, grava e edita os vídeos da sua empresa em Tubarão e região. Pacotes mensais ou avulsos, com roteiro, direção e edição."}],["$","link","2",{"rel":"icon","href":"/icon.svg?icon.2eg3mbkhakdws.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","3",{}]]
